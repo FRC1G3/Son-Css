@@ -1,0 +1,143 @@
+*{
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+
+}
+nav{
+    display: flex;
+    padding: 15px 170px;
+    justify-content: space-between;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+nav h1{
+    display: flex;
+    gap: 0px;
+    font-size: 24px;
+    cursor: pointer;
+}
+nav h1 a{
+    display: flex;
+    gap: 0px;
+    color: darkred;
+}
+nav h1 span{
+   color:  #f8dbdb;
+}
+nav ul li {
+color: red;
+font-size: 12px;
+transition: 0.2s;
+cursor: pointer;
+}
+
+nav ul li:hover{
+    color: #f8dbdb;
+    transform: translatex(2px);
+}
+
+.heading{
+    background-color: red;
+    padding: 35px 170px;
+    font-size: 22px;
+   color:  #f8dbdb;
+}
+
+.sec2{
+    padding: 25px 180px;
+    display: flex;
+    gap: 130px;
+     width: 100%
+}
+.LeftHeading{
+    padding: 0;
+    width: 30%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 12px;
+
+}
+.LeftHeading .heading2{
+font-size: 18px;
+width: 100%;
+font-size:16px ;
+font-weight: 600;
+color: darkred;
+margin-bottom: 10px;
+}
+.LeftHeading li{
+    color: red;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.LeftHeading li:hover{
+    color: #f8dbdb;
+    transform: translatex(2px);
+}
+.rightHeading{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.rightHeading p{
+color: gray;
+font-size: 12px;
+line-height: 25px;
+}
+button{
+    width: 30%;
+    padding: 0;
+    margin-bottom: -10px;
+    border: 1px solid rgba(128, 128, 128, 0.398);
+}
+button a{
+    font-size: 16px;
+    width: 100%;
+    padding: 5px 0px;
+    color: black;
+    font-weight: 600;
+}
+.bottomP{
+    margin-top: -20px;
+}
+
+.bottomTop{
+    background-color: #f8dbdb;;
+    padding: 40px 170px;
+    display: flex;
+    gap: 60px;
+    line-height: 30px;
+}
+.bottomTop__card{
+    width: 30%;
+    p{
+        font-size: 12px;
+        color:red;
+        font-weight: 100;
+    }
+}
+.bottomTop__card h3{
+    font-size: 18px;
+    color: darkred;
+    margin-bottom: 20px;
+}
+footer{
+    display: flex;
+    justify-content: center;align-items: center;
+    padding: 30px;
+    font-size: 12px;
+}
+footer span span{
+    color: red;
+}
